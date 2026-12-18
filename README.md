@@ -66,5 +66,5 @@
 
 ## 📊 GitHub Stats
 <p align="left">
-  <img src="https://github-readme-stats-blond-three-38.vercel.app/api/top-langs/?username=Ewan-lrx&theme=tokyonight"/>
+  <img src="https://github-readme-stats-blond-three-38.vercel.app/api/top-langs/?username=Ewan-lrx&theme=tokyonight&v=2"/>
 </p>
