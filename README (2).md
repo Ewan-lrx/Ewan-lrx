@@ -1,39 +1,49 @@
 <p align="center">
-  <img src="./higanbana_dis.gif" width="800" alt="Spider lily dissolving into hexadecimal">
+  <img src="./higanbana_dis.gif" width="1000"">
 </p>
 
-<h1 align="center">Ewan Le Roux</h1>
+<h1 align="center">
+  <img src="./higanbana_icon_noir.svg" width="25" alt=""> Ewan Le Roux
+</h1>
 
 <p align="center">
-  Computer Science student at 42 Le Havre, specializing in <b>Cybersecurity</b><br>
-  Looking for a work-study position (alternance)
+  <img src="https://img.shields.io/badge/C-0d1117?style=flat-square&logo=c&logoColor=ff2b2b" alt="C">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=ff2b2b" alt="Python">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=ff2b2b" alt="Linux">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=ff2b2b" alt="Git">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=ff2b2b" alt="Docker">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/NGINX-0d1117?style=flat-square&logo=nginx&logoColor=ff2b2b" alt="NGINX">
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ewan-le-roux-b25a852b1/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square" alt="LinkedIn"></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://tryhackme.com/p/Obito44"><img src="https://img.shields.io/badge/TryHackMe-0d1117?style=flat-square&logo=tryhackme&logoColor=ff2b2b" alt="TryHackMe"></a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/C-0d1117?style=flat-square&logo=c&logoColor=ff2b2b" alt="C">
-  <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=ff2b2b" alt="Python">
-  <img src="https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=ff2b2b" alt="Linux">
-  <img src="https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=ff2b2b" alt="Git">
-</p>
+## About Me
 
-## About
+I'm a Computer Science student at 42 Le Havre, where learning is project-based and peer-reviewed. I like understanding how things work under the hood, which is why I often rebuild them from scratch: hashing algorithms, AES encryption, authentication tokens.
 
-I work mainly in C and Python, with a focus on cryptography, systems security, reverse engineering and vulnerability analysis.
+**Looking for a work-study position (alternance) in cybersecurity**
+
+- **Security interests**: cryptography and cryptanalysis, systems security, reverse engineering, vulnerability analysis
+- **Languages**: C, Python, Go, JavaScript (Node.js)
 
 ## Featured project
 
-### ft_transcendence: multiplayer web Tetris
+### [ft_transcendence](https://github.com/Log-76/ft_transcendence-): multiplayer web Tetris
 
 Final group project of the 42 common core, and my largest so far. I worked on the Node.js back end and the Docker setup.
 
 - **Game:** server-side engine, solo mode and real-time multiplayer rooms (Socket.IO)
-- **Authentication:** hand-written JWT (HS256), argon2id password hashing, HttpOnly session cookies
-- **Infrastructure:** Docker, NGINX reverse proxy serving HTTPS, Prisma with SQLite
+- **Authentication:** hand-written JWT (HS256), argon2id password hashing, HttpOnly session cookies, 2FA
+- **Infrastructure:** Docker, NGINX reverse proxy serving HTTPS
 
 ## Cryptography
 
@@ -75,6 +85,6 @@ Final group project of the 42 common core, and my largest so far. I worked on th
 
 ## Stats
 
-<p align="center">
+<p align="left">
   <img src="https://github-readme-stats-blond-three-38.vercel.app/api/top-langs/?username=Ewan-lrx&layout=compact&bg_color=0d1117&title_color=ff2b2b&text_color=c9d1d9&hide_border=true" alt="Top languages">
 </p>
