@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./higanbana_dis.gif" width="900">
+</p>
+
 <h1 align="center">👋 Hi, I'm Ewan </h1>
 
 <p align="center">
